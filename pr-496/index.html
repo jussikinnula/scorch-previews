@@ -14,6 +14,7 @@
       content="An artillery game between friends: from a shared screen with phones as controllers, or over the network."
     />
     <meta name="theme-color" content="#101018" />
+    <link rel="canonical" href="https://scorch.mobile/" />
     <!--
       The site in AdSense. Only this line and client/public/ads.txt are in every build: the script of the ads
       is added by client/ads/ads.ts, and only in production (ADSENSE_CLIENT).
@@ -57,11 +58,28 @@
       name="twitter:image:alt"
       content="The name of the game in glowing, battle-scarred steel over a burning battlefield with tanks."
     />
-    <script type="module" crossorigin src="/pr-496/assets/main-CzpQDv7A.js"></script>
+    <script type="module" crossorigin src="/pr-496/assets/main-CK8-CPSP.js"></script>
     <link rel="modulepreload" crossorigin href="/pr-496/assets/react-DvXU6kJ2.js">
     <link rel="stylesheet" crossorigin href="/pr-496/assets/main-C4r4W38F.css">
   </head>
   <body>
     <div id="root"></div>
+    <!--
+      What the page is, for one who reads it without running the game: the game needs scripts, and the pages of
+      text beside it (client/pages/site.ts) do not.
+    -->
+    <noscript>
+      <h1>Scorch</h1>
+      <p>
+        An artillery game for the browser, after Scorched Earth: tanks on a landscape that is blown apart, wind, a large
+        arsenal, and a shop between the rounds. Play it alone against computer tanks, with friends around one big screen
+        with phones as the controllers, or online. The game needs JavaScript.
+      </p>
+      <p>
+        <a href="./how-to-play/">How to play</a> · <a href="./weapons/">Weapons and accessories</a> ·
+        <a href="./history/">The history of Scorched Earth, and Scorch</a> · <a href="./whats-new/">What's new</a> ·
+        <a href="./privacy/">Privacy</a>
+      </p>
+    </noscript>
   </body>
 </html>
