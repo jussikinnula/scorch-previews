@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weapons and accessories – Scorch</title>
+    <meta
+      name="description"
+      content="Every weapon and accessory of Scorch: what each does, how to use it well, its price and its numbers, from Baby Missile to Death's Head."
+    />
+    <meta name="theme-color" content="#101018" />
+    <meta name="google-adsense-account" content="ca-pub-8314941610092575" />
+    <!-- The paths are relative, so that the page works at /weapons/ and in the previews at /pr-N/weapons/ -->
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+    <link rel="canonical" href="https://scorch.mobile/weapons/" />
+    <link rel="stylesheet" crossorigin href="/pr-516/assets/pages-d5SIzK70.css">
+  </head>
+  <!--
+    The weapons and the accessories as a page of the site (client/pages/site.ts). Its list is written by the build
+    from the reference of the game (client/arsenal) and the data of the game, at the mark below: nothing of an
+    item is written here.
+  -->
+  <body>
+    <header class="site">
+      <a class="site__name" href="../">Scorch</a>
+      <nav aria-label="Pages">
+        <a href="../how-to-play/">How to play</a>
+        <a href="../weapons/" aria-current="page">Weapons</a>
+        <a href="../history/">History</a>
+        <a href="../whats-new/">What's new</a>
+      </nav>
+      <a class="site__play" href="../">Play the game</a>
+    </header>
+    <main>
+      <h1>Weapons and accessories</h1>
+      <p class="lead">
+        Everything the shop of Scorch sells: what each weapon and accessory does, how to use it well, and its numbers as
+        the game has them.
+      </p>
+      <p>
+        The arsenal is that of Scorched Earth: explosives from the free Baby Missile to the Nuke, warheads that split in
+        the air, rollers, diggers and sandhogs that work under the ground, napalm, energy weapons, weapons that only
+        move dirt, guidance systems, shields, parachutes, batteries and fuel. Between the rounds everyone buys with the
+        money of the last round. A game has an arms level, set by its host, and the strongest items are sold only at the
+        higher levels.
+      </p>
+      <p>
+        The sizes below are in pixels of the original game, whose field Scorch follows. In the game itself, the name of
+        an item in the shop opens the same entry, with a short scene of a tank using it.
+      </p>
+      <ul class="index"><li><a href="#explosives">Explosives</a></li><li><a href="#many">Many explosions</a></li><li><a href="#rollers">Rollers</a></li><li><a href="#underground">Underground</a></li><li><a href="#fire">Fire</a></li><li><a href="#energy">Energy weapons</a></li><li><a href="#dirt">Adding dirt</a></li><li><a href="#clearing">Clearing dirt</a></li><li><a href="#tracers">Tracers</a></li><li><a href="#guidance">Guidance systems</a></li><li><a href="#shields">Shields</a></li><li><a href="#gear">Tank gear</a></li></ul>
+<section id="explosives">
+<h2>Explosives</h2>
+<p class="about">One projectile, one explosion. Bigger costs more and reloads slower.</p>
+<article id="baby-missile">
+<h3>Baby Missile</h3>
+<p class="summary">The basic shot. Everyone always has as many as they want.</p>
+<p>A small explosion where it lands. Several hits are needed to destroy a tank.</p>
+<p>It never runs out, and it reloads fastest in Live: use it to find the range, and to finish off damaged tanks.</p>
+<p>A Missile takes more energy and makes a bigger hole, but has to be bought.</p>
+<dl class="facts"><div><dt>Explosion radius</dt><dd>10 <small>In pixels of the original; Explosion Scale makes it larger</small></dd></div><div><dt>Damage</dt><dd>Up to 50 of 100 <small>At the middle; less further out</small></dd></div><div><dt>Reload in Live</dt><dd>3 s</dd></div><div><dt>Burrows</dt><dd>Yes <small>With Tunneling on, unless a Contact Trigger is armed</small></dd></div><div><dt>Price</dt><dd>Free <small>Everyone always has as many as they want</small></dd></div><div><dt>Arms level</dt><dd>Every game</dd></div></dl>
+</article>
+<article id="missile">
+<h3>Missile</h3>
+<p class="summary">A bigger, harder-hitting Baby Missile.</p>
+<p>A medium explosion where it lands. Cheap, and the workhorse of the early rounds.</p>
+<p>Reaches further than a Baby Missile, for a small price. The Baby Nuke is the next step up.</p>
+<dl class="facts"><div><dt>Explosion radius</dt><dd>20 <small>In pixels of the original; Explosion Scale makes it larger</small></dd></div><div><dt>Damage</dt><dd>Up to 75 of 100 <small>At the middle; less further out</small></dd></div><div><dt>Reload in Live</dt><dd>5 s</dd></div><div><dt>Burrows</dt><dd>Yes <small>With Tunneling on, unless a Contact Trigger is armed</small></dd></div><div><dt>Guidance</dt><dd>Can be steered</dd></div><div><dt>Price</dt><dd>$1,875 for 5 <small>$375 each</small></dd></div><div><dt>Carry at most</dt><dd>99</dd></div><div><dt>Arms level</dt><dd>Every game <small>Sold at every arms level</small></dd></div></dl>
+</article>
+<article id="baby-nuke">
+<h3>Baby Nuke</h3>
+<p class="summary">A large explosion that destroys a tank it lands next to.</p>
+<p>Takes a big bowl out of the ground. Even a near miss hurts, so it forgives a rough aim.</p>
+<p>Mind your own tank: an explosion this big reaches far.</p>
+<p>A Nuke reaches much further, and costs more.</p>
+<dl class="facts"><div><dt>Explosion radius</dt><dd>40 <small>In pixels of the original; Explosion Scale makes it larger</small></dd></div><div><dt>Damage</dt><dd>Up to 100 of 100 <small>At the middle; less further out</small></dd></div><div><dt>Reload in Live</dt><dd>12 s</dd></div><div><dt>Burrows</dt><dd>Yes <small>With Tunneling on, unless a Contact Trigger is armed</small></dd></div><div><dt>Guidance</dt><dd>Can be steered</dd></div><div><dt>Price</dt><dd>$10,000 for 3 <small>$3,333 each</small></dd></div><div><dt>Carry at most</dt><dd>99</dd></div><div><dt>Arms level</dt><dd>Every game <small>Sold at every arms level</small></dd></div></dl>
+</article>
+<article id="nuke">
+<h3>Nuke</h3>
+<p class="summary">The biggest single explosion in the game.</p>
+<p>Flattens a hill and anything on it. The flash lights up the whole field.</p>
+<p>Never fire it at a tank close to your own: you are likely inside the explosion too.</p>
+<p>Bought one at a time. Use a Baby Nuke when the target is near you.</p>
+<dl class="facts"><div><dt>Explosion radius</dt><dd>75 <small>In pixels of the original; Explosion Scale makes it larger</small></dd></div><div><dt>Damage</dt><dd>Up to 100 of 100 <small>At the middle; less further out</small></dd></div><div><dt>Reload in Live</dt><dd>20 s</dd></div><div><dt>Burrows</dt><dd>Yes <small>With Tunneling on, unless a Contact Trigger is armed</small></dd></div><div><dt>Guidance</dt><dd>Can be steered</dd></div><div><dt>Price</dt><dd>$12,000 for 1</dd></div><div><dt>Carry at most</dt><dd>99</dd></div><div><dt>Arms level</dt><dd>1 or higher <small>Not sold in a game with a lower arms level</small></dd></div></dl>
+</article>
+</section>
+<section id="many">
+<h2>Many explosions</h2>
+<p class="about">One shot that becomes several explosions: good against a tank that hides or shields itself.</p>
+<article id="mirv">
+<h3>MIRV</h3>
+<p class="summary">Splits into several warheads at the top of its flight.</p>
+<p>Fire it high: at the top of its arc it splits and the warheads fan out and rain down over a wide area.</p>
+<p>If it hits something before the top, it goes off there as one warhead and throws the others on.</p>
+<p>A guidance system cannot steer it, and is not used up.</p>
+<p>Spreads its damage wide. Death's Head is the same idea with more and bigger warheads.</p>
+<dl class="facts"><div><dt>Warheads</dt><dd>5</dd></div><div><dt>Explosion radius</dt><dd>20 <small>Of each warhead, in pixels of the original</small></dd></div><div><dt>Damage</dt><dd>Up to 75 of 100 <small>At the middle; less further out</small></dd></div><div><dt>Reload in Live</dt><dd>15 s</dd></div><div><dt>Burrows</dt><dd>Yes <small>With Tunneling on, unless a Contact Trigger is armed</small></dd></div><div><dt>Guidance</dt><dd>Cannot be steered</dd></div><div><dt>Price</dt><dd>$10,000 for 3 <small>$3,333 each</small></dd></div><div><dt>Carry at most</dt><dd>99</dd></div><div><dt>Arms level</dt><dd>2 or higher <small>Not sold in a game with a lower arms level</small></dd></div></dl>
+</article>
+<article id="deaths-head">
+<h3>Death's Head</h3>
+<p class="summary">A huge MIRV: more warheads, each one larger.</p>
+<p>Fire it high, as a MIRV. Its warheads cover a large part of the field, so it hits tanks that hide behind hills.</p>
+<p>A guidance system cannot steer it, and is not used up.</p>
+<p>Only at the top arms level, bought one at a time.</p>
+<dl class="facts"><div><dt>Warheads</dt><dd>9</dd></div><div><dt>Explosion radius</dt><dd>35 <small>Of each warhead, in pixels of the original</small></dd></div><div><dt>Damage</dt><dd>Up to 100 of 100 <small>At the middle; less further out</small></dd></div><div><dt>Reload in Live</dt><dd>25 s</dd></div><div><dt>Burrows</dt><dd>Yes <small>With Tunneling on, unless a Contact Trigger is armed</small></dd></div><div><dt>Guidance</dt><dd>Cannot be steered</dd></div><div><dt>Price</dt><dd>$20,000 for 1</dd></div><div><dt>Carry at most</dt><dd>99</dd></div><div><dt>Arms level</dt><dd>4 or higher <small>Not sold in a game with a lower arms level</small></dd></div></dl>
+</article>
+<article id="leap-frog">
+<h3>Leap Frog</h3>
+<p class="summary">Explodes three times, each blast bigger, leaping on after each.</p>
+<p>After each of the first explosions it jumps on in the same direction and goes off again, larger.</p>
+<p>The first blasts wear down a shield, so the last one gets through: good against shielded tanks.</p>
+<p>Hits a line of ground along its way, where a MIRV spreads over a wide area.</p>
+<dl class="facts"><div><dt>Explosions</dt><dd>3</dd></div><div><dt>Explosion radius</dt><dd>20, 25, 30 <small>Of each explosion in turn, in pixels of the original</small></dd></div><div><dt>Damage</dt><dd>Up to 75 of 100 <small>At the middle; less further out</small></dd></div><div><dt>Reload in Live</dt><dd>12 s</dd></div><div><dt>Burrows</dt><dd>Yes <small>With Tunneling on, unless a Contact Trigger is armed</small></dd></div><div><dt>Guidance</dt><dd>Can be steered</dd></div><div><dt>Price</dt><dd>$10,000 for 2 <small>$5,000 each</small></dd></div><div><dt>Carry at most</dt><dd>99</dd></div><div><dt>Arms level</dt><dd>3 or higher <small>Not sold in a game with a lower arms level</small></dd></div></dl>
+</article>
+<article id="funky-bomb">
+<h3>Funky Bomb</h3>
+<p class="summary">Explodes and throws five to ten bombs around itself.</p>
+<p>Each bomb flies its own way and explodes where it lands, so the damage is scattered unpredictably around the hit.</p>
+<p>Less precise than a MIRV, but it all comes down around where it hits.</p>
+<dl class="facts"><div><dt>Bombs</dt><dd>5 to 10 <small>By chance</small></dd></div><div><dt>Explosion radius</dt><dd>20 <small>Of the first explosion; the bombs have sizes of their own</small></dd></div><div><dt>Damage</dt><dd>Up to 75 of 100 <small>At the middle; less further out</small></dd></div><div><dt>Reload in Live</dt><dd>18 s</dd></div><div><dt>Burrows</dt><dd>Yes <small>With Tunneling on, unless a Contact Trigger is armed</small></dd></div><div><dt>Guidance</dt><dd>Can be steered</dd></div><div><dt>Price</dt><dd>$7,000 for 2 <small>$3,500 each</small></dd></div><div><dt>Carry at most</dt><dd>99</dd></div><div><dt>Arms level</dt><dd>4 or higher <small>Not sold in a game with a lower arms level</small></dd></div></dl>
+</article>
+</section>
+<section id="rollers">
+<h2>Rollers</h2>
+<p class="about">Land, roll downhill, and explode at a tank or at the bottom of the slope.</p>
+<article id="baby-roller">
+<h3>Baby Roller</h3>
+<p class="summary">Rolls downhill from where it lands, then explodes.</p>
+<p>It never rolls up: it explodes at a tank, or where the ground ahead starts to rise.</p>
+<p>Aim above a tank that sits in a valley, and it rolls down to it. A shield is ground to it: it rolls off the ring.</p>
+<p>Small and cheap, in big bundles. The Roller and the Heavy Roller explode bigger.</p>
+<dl class="facts"><div><dt>Explosion radius</dt><dd>10 <small>In pixels of the original; Explosion Scale makes it larger</small></dd></div><div><dt>Damage</dt><dd>Up to 50 of 100 <small>At the middle; less further out</small></dd></div><div><dt>Reload in Live</dt><dd>5 s</dd></div><div><dt>Guidance</dt><dd>Can be steered</dd></div><div><dt>Price</dt><dd>$5,000 for 10 <small>$500 each</small></dd></div><div><dt>Carry at most</dt><dd>99</dd></div><div><dt>Arms level</dt><dd>2 or higher <small>Not sold in a game with a lower arms level</small></dd></div></dl>
+</article>
+<article id="roller">
+<h3>Roller</h3>
+<p class="summary">A roller with a medium explosion.</p>
+<p>Rolls downhill from where it lands and explodes at a tank or at the foot of the slope.</p>
+<p>Between the Baby Roller and the Heavy Roller in size and price.</p>
+<dl class="facts"><div><dt>Explosion radius</dt><dd>20 <small>In pixels of the original; Explosion Scale makes it larger</small></dd></div><div><dt>Damage</dt><dd>Up to 75 of 100 <small>At the middle; less further out</small></dd></div><div><dt>Reload in Live</dt><dd>7 s</dd></div><div><dt>Guidance</dt><dd>Can be steered</dd></div><div><dt>Price</dt><dd>$6,000 for 5 <small>$1,200 each</small></dd></div><div><dt>Carry at most</dt><dd>99</dd></div><div><dt>Arms level</dt><dd>2 or higher <small>Not sold in a game with a lower arms level</small></dd></div></dl>
+</article>
+<article id="heavy-roller">
+<h3>Heavy Roller</h3>
+<p class="summary">A roller with a large explosion.</p>
+<p>Rolls downhill as the others, and the big explosion hurts a tank even when it stops a little short.</p>
+<p>The biggest roller explosion, delivered to the bottom of a valley.</p>
+<dl class="facts"><div><dt>Explosion radius</dt><dd>45 <small>In pixels of the original; Explosion Scale makes it larger</small></dd></div><div><dt>Damage</dt><dd>Up to 100 of 100 <small>At the middle; less further out</small></dd></div><div><dt>Reload in Live</dt><dd>14 s</dd></div><div><dt>Guidance</dt><dd>Can be steered</dd></div><div><dt>Price</dt><dd>$6,750 for 2 <small>$3,375 each</small></dd></div><div><dt>Carry at most</dt><dd>99</dd></div><div><dt>Arms level</dt><dd>3 or higher <small>Not sold in a game with a lower arms level</small></dd></div></dl>
+</article>
+</section>
+<section id="underground">
+<h2>Underground</h2>
+<p class="about">Go into the dirt where they land. Diggers dig tunnels; sandhogs blow up tanks from below.</p>
+<article id="baby-digger">
+<h3>Baby Digger</h3>
+<p class="summary">One head that digs a long, winding tunnel into the dirt.</p>
+<p>Lands and digs: the dirt above the tunnel falls a moment later. It does nothing to a tank.</p>
+<p>Use it to bring down the ground under a tank, or to open a way through a hill.</p>
+<p>One long tunnel, where a Digger digs several shorter ones.</p>
+<dl class="facts"><div><dt>Heads</dt><dd>1</dd></div><div><dt>Tunnel</dt><dd>800 steps long <small>Of each head, a pixel of the original a step</small></dd></div><div><dt>Damage</dt><dd>None <small>A fall it causes can hurt</small></dd></div><div><dt>Reload in Live</dt><dd>3 s</dd></div><div><dt>Guidance</dt><dd>Can be steered</dd></div><div><dt>Price</dt><dd>$3,000 for 10 <small>$300 each</small></dd></div><div><dt>Carry at most</dt><dd>99</dd></div><div><dt>Arms level</dt><dd>Every game <small>Sold at every arms level</small></dd></div></dl>
+</article>
+<article id="digger">
+<h3>Digger</h3>
+<p class="summary">Several heads that dig winding tunnels into the dirt.</p>
+<p>Lands and digs a cave-like spread of tunnels. It does nothing to a tank, but the dirt above falls.</p>
+<p>Wider than the Baby Digger. The Heavy Digger has more heads.</p>
+<dl class="facts"><div><dt>Heads</dt><dd>5</dd></div><div><dt>Tunnel</dt><dd>380 steps long <small>Of each head, a pixel of the original a step</small></dd></div><div><dt>Damage</dt><dd>None <small>A fall it causes can hurt</small></dd></div><div><dt>Reload in Live</dt><dd>4 s</dd></div><div><dt>Guidance</dt><dd>Can be steered</dd></div><div><dt>Price</dt><dd>$2,500 for 5 <small>$500 each</small></dd></div><div><dt>Carry at most</dt><dd>99</dd></div><div><dt>Arms level</dt><dd>Every game <small>Sold at every arms level</small></dd></div></dl>
+</article>
+<article id="heavy-digger">
+<h3>Heavy Digger</h3>
+<p class="summary">Many heads that dig winding tunnels into the dirt.</p>
+<p>Digs out a large hollow under where it lands, and the dirt above falls.</p>
+<p>The most heads of the diggers.</p>
+<dl class="facts"><div><dt>Heads</dt><dd>7</dd></div><div><dt>Tunnel</dt><dd>380 steps long <small>Of each head, a pixel of the original a step</small></dd></div><div><dt>Damage</dt><dd>None <small>A fall it causes can hurt</small></dd></div><div><dt>Reload in Live</dt><dd>6 s</dd></div><div><dt>Guidance</dt><dd>Can be steered</dd></div><div><dt>Price</dt><dd>$6,750 for 2 <small>$3,375 each</small></dd></div><div><dt>Carry at most</dt><dd>99</dd></div><div><dt>Arms level</dt><dd>1 or higher <small>Not sold in a game with a lower arms level</small></dd></div></dl>
+</article>
+<article id="baby-sandhog">
+<h3>Baby Sandhog</h3>
+<p class="summary">Tunnelling heads that set off charges under the ground.</p>
+<p>Each head digs straight tunnels that turn now and then, and explodes along them. A head that reaches a tank goes off there.</p>
+<p>A shield does not stop the charges: they come from below. Aim at the ground near a shielded tank.</p>
+<p>Unlike a digger, a sandhog damages tanks.</p>
+<dl class="facts"><div><dt>Heads</dt><dd>5</dd></div><div><dt>Charges</dt><dd>2 a head <small>Along its tunnel, the last at its end</small></dd></div><div><dt>Explosion radius</dt><dd>10 <small>Of each charge, in pixels of the original</small></dd></div><div><dt>Damage</dt><dd>Up to 50 of 100 <small>Of each charge, at its middle; a shield does not stop it</small></dd></div><div><dt>Reload in Live</dt><dd>6 s</dd></div><div><dt>Guidance</dt><dd>Can be steered</dd></div><div><dt>Price</dt><dd>$10,000 for 10 <small>$1,000 each</small></dd></div><div><dt>Carry at most</dt><dd>99</dd></div><div><dt>Arms level</dt><dd>Every game <small>Sold at every arms level</small></dd></div></dl>
+</article>
+<article id="sandhog">
+<h3>Sandhog</h3>
+<p class="summary">More heads and stronger charges than the Baby Sandhog.</p>
+<p>Digs under a wide area and blows it up from below, shield or no shield.</p>
+<p>Between the Baby Sandhog and the Heavy Sandhog.</p>
+<dl class="facts"><div><dt>Heads</dt><dd>7</dd></div><div><dt>Charges</dt><dd>2 a head <small>Along its tunnel, the last at its end</small></dd></div><div><dt>Explosion radius</dt><dd>12 <small>Of each charge, in pixels of the original</small></dd></div><div><dt>Damage</dt><dd>Up to 60 of 100 <small>Of each charge, at its middle; a shield does not stop it</small></dd></div><div><dt>Reload in Live</dt><dd>9 s</dd></div><div><dt>Guidance</dt><dd>Can be steered</dd></div><div><dt>Price</dt><dd>$16,750 for 5 <small>$3,350 each</small></dd></div><div><dt>Carry at most</dt><dd>99</dd></div><div><dt>Arms level</dt><dd>Every game <small>Sold at every arms level</small></dd></div></dl>
+</article>
+<article id="heavy-sandhog">
+<h3>Heavy Sandhog</h3>
+<p class="summary">The most and longest tunnels, with the most charges.</p>
+<p>Undermines a large area. Fire it into a hill under a tank that hides behind a strong shield.</p>
+<p>The strongest of the sandhogs, in a small bundle.</p>
+<dl class="facts"><div><dt>Heads</dt><dd>8</dd></div><div><dt>Charges</dt><dd>3 a head <small>Along its tunnel, the last at its end</small></dd></div><div><dt>Explosion radius</dt><dd>15 <small>Of each charge, in pixels of the original</small></dd></div><div><dt>Damage</dt><dd>Up to 75 of 100 <small>Of each charge, at its middle; a shield does not stop it</small></dd></div><div><dt>Reload in Live</dt><dd>14 s</dd></div><div><dt>Guidance</dt><dd>Can be steered</dd></div><div><dt>Price</dt><dd>$25,000 for 2 <small>$12,500 each</small></dd></div><div><dt>Carry at most</dt><dd>99</dd></div><div><dt>Arms level</dt><dd>1 or higher <small>Not sold in a game with a lower arms level</small></dd></div></dl>
+</article>
+</section>
+<section id="fire">
+<h2>Fire</h2>
+<p class="about">Liquid fire that runs downhill and burns what it lies on.</p>
+<article id="napalm">
+<h3>Napalm</h3>
+<p class="summary">Spills burning liquid that flows downhill and burns.</p>
+<p>It spills where it lands and runs down the slope into the hollows, and burns for a moment.</p>
+<p>The deeper it lies at a tank, the more it takes: it is deadly in a valley, weak on a hilltop.</p>
+<p>Land it uphill of a tank and let it run down.</p>
+<p>Hot Napalm burns harder and there is more of it.</p>
+<dl class="facts"><div><dt>Damage</dt><dd>Up to 60 of 100 <small>The deeper it lies at a tank, the more</small></dd></div><div><dt>Reload in Live</dt><dd>8 s</dd></div><div><dt>Guidance</dt><dd>Can be steered</dd></div><div><dt>Price</dt><dd>$10,000 for 10 <small>$1,000 each</small></dd></div><div><dt>Carry at most</dt><dd>99</dd></div><div><dt>Arms level</dt><dd>2 or higher <small>Not sold in a game with a lower arms level</small></dd></div></dl>
+</article>
+<article id="hot-napalm">
+<h3>Hot Napalm</h3>
+<p class="summary">More napalm, and hotter.</p>
+<p>Flows and burns as Napalm, and destroys a tank it pools around.</p>
+<p>More expensive and only at the top arms level, in a small bundle.</p>
+<dl class="facts"><div><dt>Damage</dt><dd>Up to 100 of 100 <small>The deeper it lies at a tank, the more</small></dd></div><div><dt>Reload in Live</dt><dd>14 s</dd></div><div><dt>Guidance</dt><dd>Can be steered</dd></div><div><dt>Price</dt><dd>$20,000 for 2 <small>$10,000 each</small></dd></div><div><dt>Carry at most</dt><dd>99</dd></div><div><dt>Arms level</dt><dd>4 or higher <small>Not sold in a game with a lower arms level</small></dd></div></dl>
+</article>
+</section>
+<section id="energy">
+<h2>Energy weapons</h2>
+<p class="about">Not fired as projectiles: no wind, no arc. Batteries make them stronger.</p>
+<article id="plasma-blast">
+<h3>Plasma Blast</h3>
+<p class="summary">A burst of energy around your own tank.</p>
+<p>Not a projectile: it goes off around the tank that fires it, through the dirt, and damages the other tanks it reaches.</p>
+<p>The more batteries it uses, the larger it is: the power you set decides how many, up to five. It never hurts your own tank.</p>
+<p>Use it when another tank is close.</p>
+<p>Where the turret points does not matter. The Laser reaches across the field in one line.</p>
+<dl class="facts"><div><dt>Explosion radius</dt><dd>10 to 75 <small>With no batteries to 5, in pixels of the original</small></dd></div><div><dt>Damage</dt><dd>40 to 100 <small>Of 100, with no batteries to 5; less further away</small></dd></div><div><dt>Batteries</dt><dd>Up to 5 a shot <small>The power of the shot chooses how many</small></dd></div><div><dt>Reload in Live</dt><dd>10 s</dd></div><div><dt>Guidance</dt><dd>Cannot be steered</dd></div><div><dt>Price</dt><dd>$9,000 for 5 <small>$1,800 each</small></dd></div><div><dt>Carry at most</dt><dd>99</dd></div><div><dt>Arms level</dt><dd>3 or higher <small>Not sold in a game with a lower arms level</small></dd></div></dl>
+</article>
+<article id="laser">
+<h3>Laser</h3>
+<p class="summary">A straight beam from the turret, through dirt and shields.</p>
+<p>Not a projectile: the beam goes straight the way the turret points, through hills, and damages every other tank on its way.</p>
+<p>Shields do not stop it, except the Super Mag. The more batteries it uses, the stronger it is: the power you set decides how many, up to five.</p>
+<p>No arc and no wind: aim the turret straight at the tank.</p>
+<dl class="facts"><div><dt>Damage</dt><dd>40 to 100 <small>Of 100, with no batteries to 5; the same to every tank it passes</small></dd></div><div><dt>Batteries</dt><dd>Up to 5 a shot <small>The power of the shot chooses how many</small></dd></div><div><dt>Reload in Live</dt><dd>8 s</dd></div><div><dt>Guidance</dt><dd>Cannot be steered</dd></div><div><dt>Price</dt><dd>$5,000 for 5 <small>$1,000 each</small></dd></div><div><dt>Carry at most</dt><dd>99</dd></div><div><dt>Arms level</dt><dd>2 or higher <small>Not sold in a game with a lower arms level</small></dd></div></dl>
+</article>
+</section>
+<section id="dirt">
+<h2>Adding dirt</h2>
+<p class="about">Do no damage: they bury tanks, fill holes and build walls.</p>
+<article id="dirt-clod">
+<h3>Dirt Clod</h3>
+<p class="summary">Makes a small ball of dirt where it lands.</p>
+<p>There is no explosion: a ball of dirt appears, and what hangs in the air falls.</p>
+<p>Bury a tank to make it hard to hit, or to make its own shots tunnel into the dirt.</p>
+<p>The smallest of the dirt balls. A Dirt Ball and a Ton of Dirt make larger ones.</p>
+<dl class="facts"><div><dt>Ball of dirt</dt><dd>Radius 20 <small>In pixels of the original</small></dd></div><div><dt>Damage</dt><dd>None</dd></div><div><dt>Reload in Live</dt><dd>4 s</dd></div><div><dt>Guidance</dt><dd>Can be steered</dd></div><div><dt>Price</dt><dd>$5,000 for 10 <small>$500 each</small></dd></div><div><dt>Carry at most</dt><dd>99</dd></div><div><dt>Arms level</dt><dd>Every game <small>Sold at every arms level</small></dd></div></dl>
+</article>
+<article id="dirt-ball">
+<h3>Dirt Ball</h3>
+<p class="summary">Makes a ball of dirt where it lands.</p>
+<p>Buries a tank, or builds a wall between you and another tank.</p>
+<p>Between the Dirt Clod and the Ton of Dirt.</p>
+<dl class="facts"><div><dt>Ball of dirt</dt><dd>Radius 35 <small>In pixels of the original</small></dd></div><div><dt>Damage</dt><dd>None</dd></div><div><dt>Reload in Live</dt><dd>6 s</dd></div><div><dt>Guidance</dt><dd>Can be steered</dd></div><div><dt>Price</dt><dd>$5,000 for 5 <small>$1,000 each</small></dd></div><div><dt>Carry at most</dt><dd>99</dd></div><div><dt>Arms level</dt><dd>Every game <small>Sold at every arms level</small></dd></div></dl>
+</article>
+<article id="ton-of-dirt">
+<h3>Ton of Dirt</h3>
+<p class="summary">Makes a huge ball of dirt where it lands.</p>
+<p>Buries anything near where it lands, or builds a mountain to hide behind.</p>
+<p>The biggest of the dirt balls.</p>
+<dl class="facts"><div><dt>Ball of dirt</dt><dd>Radius 70 <small>In pixels of the original</small></dd></div><div><dt>Damage</dt><dd>None</dd></div><div><dt>Reload in Live</dt><dd>12 s</dd></div><div><dt>Guidance</dt><dd>Can be steered</dd></div><div><dt>Price</dt><dd>$6,750 for 2 <small>$3,375 each</small></dd></div><div><dt>Carry at most</dt><dd>99</dd></div><div><dt>Arms level</dt><dd>1 or higher <small>Not sold in a game with a lower arms level</small></dd></div></dl>
+</article>
+<article id="liquid-dirt">
+<h3>Liquid Dirt</h3>
+<p class="summary">Liquid dirt that runs downhill, fills holes and then sets.</p>
+<p>Oozes out where it lands, flows into the lowest places and sets there.</p>
+<p>Fill the crater a tank is hiding in, or flood a valley to bury the tank at its bottom.</p>
+<p>A ball of dirt stays where it lands; Liquid Dirt goes where the ground is lowest.</p>
+<dl class="facts"><div><dt>Damage</dt><dd>None</dd></div><div><dt>Reload in Live</dt><dd>5 s</dd></div><div><dt>Guidance</dt><dd>Can be steered</dd></div><div><dt>Price</dt><dd>$5,000 for 10 <small>$500 each</small></dd></div><div><dt>Carry at most</dt><dd>99</dd></div><div><dt>Arms level</dt><dd>2 or higher <small>Not sold in a game with a lower arms level</small></dd></div></dl>
+</article>
+<article id="dirt-charge">
+<h3>Dirt Charge</h3>
+<p class="summary">Throws a wedge of dirt from the turret, the way it points.</p>
+<p>Not a projectile: the dirt is thrown out from your own tank, so wind and range do not matter.</p>
+<p>Build a wall in front of your tank, or pile dirt on a tank right next to you.</p>
+<p>The opposite of a Riot Charge, which takes a wedge of dirt away.</p>
+<dl class="facts"><div><dt>Throws dirt</dt><dd>60 far, 60° wide <small>From the turret, the way it points</small></dd></div><div><dt>Damage</dt><dd>None</dd></div><div><dt>Reload in Live</dt><dd>4 s</dd></div><div><dt>Guidance</dt><dd>Cannot be steered</dd></div><div><dt>Price</dt><dd>$5,000 for 5 <small>$1,000 each</small></dd></div><div><dt>Carry at most</dt><dd>99</dd></div><div><dt>Arms level</dt><dd>1 or higher <small>Not sold in a game with a lower arms level</small></dd></div></dl>
+</article>
+</section>
+<section id="clearing">
+<h2>Clearing dirt</h2>
+<p class="about">Do no damage: they remove dirt, to dig a tank out or to drop another one.</p>
+<article id="riot-bomb">
+<h3>Riot Bomb</h3>
+<p class="summary">Removes a ball of dirt where it lands. Does no damage.</p>
+<p>Dig a buried tank out, or take the ground from under another tank so that it falls and is hurt by the fall.</p>
+<p>Safe to use next to your own tank.</p>
+<p>The Heavy Riot Bomb removes a bigger ball.</p>
+<dl class="facts"><div><dt>Hole</dt><dd>Radius 30 <small>In pixels of the original</small></dd></div><div><dt>Damage</dt><dd>None <small>A fall it causes can hurt</small></dd></div><div><dt>Reload in Live</dt><dd>5 s</dd></div><div><dt>Burrows</dt><dd>Yes <small>With Tunneling on, unless a Contact Trigger is armed</small></dd></div><div><dt>Guidance</dt><dd>Can be steered</dd></div><div><dt>Price</dt><dd>$5,000 for 5 <small>$1,000 each</small></dd></div><div><dt>Carry at most</dt><dd>99</dd></div><div><dt>Arms level</dt><dd>3 or higher <small>Not sold in a game with a lower arms level</small></dd></div></dl>
+</article>
+<article id="heavy-riot-bomb">
+<h3>Heavy Riot Bomb</h3>
+<p class="summary">Removes a large ball of dirt where it lands. Does no damage.</p>
+<p>Big enough to drop a tank into a deep hole: the fall takes energy unless it has a parachute.</p>
+<p>Bigger than a Riot Bomb, in a smaller bundle.</p>
+<dl class="facts"><div><dt>Hole</dt><dd>Radius 45 <small>In pixels of the original</small></dd></div><div><dt>Damage</dt><dd>None <small>A fall it causes can hurt</small></dd></div><div><dt>Reload in Live</dt><dd>8 s</dd></div><div><dt>Burrows</dt><dd>Yes <small>With Tunneling on, unless a Contact Trigger is armed</small></dd></div><div><dt>Guidance</dt><dd>Can be steered</dd></div><div><dt>Price</dt><dd>$4,750 for 2 <small>$2,375 each</small></dd></div><div><dt>Carry at most</dt><dd>99</dd></div><div><dt>Arms level</dt><dd>3 or higher <small>Not sold in a game with a lower arms level</small></dd></div></dl>
+</article>
+<article id="riot-charge">
+<h3>Riot Charge</h3>
+<p class="summary">Removes a wedge of dirt from the turret, the way it points.</p>
+<p>Not a projectile: it clears the dirt right in front of your own tank. Use it when you are buried.</p>
+<p>Point the turret where you want to shoot next, and clear the way.</p>
+<p>The Riot Blast clears a longer and wider wedge.</p>
+<dl class="facts"><div><dt>Clears dirt</dt><dd>36 far, 60° wide <small>From the turret, the way it points</small></dd></div><div><dt>Damage</dt><dd>None</dd></div><div><dt>Reload in Live</dt><dd>3 s</dd></div><div><dt>Guidance</dt><dd>Cannot be steered</dd></div><div><dt>Price</dt><dd>$2,000 for 10 <small>$200 each</small></dd></div><div><dt>Carry at most</dt><dd>99</dd></div><div><dt>Arms level</dt><dd>2 or higher <small>Not sold in a game with a lower arms level</small></dd></div></dl>
+</article>
+<article id="riot-blast">
+<h3>Riot Blast</h3>
+<p class="summary">Removes a long, wide wedge of dirt from the turret.</p>
+<p>Not a projectile: it clears a wide path from your tank. For digging out of a deep burial.</p>
+<p>Reaches further than a Riot Charge and is wider.</p>
+<dl class="facts"><div><dt>Clears dirt</dt><dd>60 far, 80° wide <small>From the turret, the way it points</small></dd></div><div><dt>Damage</dt><dd>None</dd></div><div><dt>Reload in Live</dt><dd>5 s</dd></div><div><dt>Guidance</dt><dd>Cannot be steered</dd></div><div><dt>Price</dt><dd>$5,000 for 5 <small>$1,000 each</small></dd></div><div><dt>Carry at most</dt><dd>99</dd></div><div><dt>Arms level</dt><dd>3 or higher <small>Not sold in a game with a lower arms level</small></dd></div></dl>
+</article>
+<article id="earth-disrupter">
+<h3>Earth Disrupter</h3>
+<p class="summary">Makes all the dirt that hangs in the air fall.</p>
+<p>Matters only in a game with Suspend Dirt, where dirt can be left hanging over holes.</p>
+<p>Drop the hanging dirt onto the tanks under it, or clear the air above your own.</p>
+<p>The shop hides it when Suspend Dirt is off, unless Useless Items is on.</p>
+<dl class="facts"><div><dt>Damage</dt><dd>None</dd></div><div><dt>Reload in Live</dt><dd>3 s</dd></div><div><dt>Guidance</dt><dd>Can be steered</dd></div><div><dt>Price</dt><dd>$5,000 for 10 <small>$500 each</small></dd></div><div><dt>Carry at most</dt><dd>99</dd></div><div><dt>Arms level</dt><dd>Every game <small>Sold at every arms level</small></dd></div></dl>
+</article>
+</section>
+<section id="tracers">
+<h2>Tracers</h2>
+<p class="about">Cheap shots that do nothing but show where a shot goes.</p>
+<article id="tracer">
+<h3>Tracer</h3>
+<p class="summary">Shows where a shot would go, and does nothing else.</p>
+<p>Its path is drawn on the field as a line in your colour: fire it, then correct the aim before firing a real weapon.</p>
+<p>The cheapest way to find the range. The Smoke Tracer costs more.</p>
+<dl class="facts"><div><dt>Damage</dt><dd>None</dd></div><div><dt>Reload in Live</dt><dd>1 s</dd></div><div><dt>Guidance</dt><dd>Can be steered</dd></div><div><dt>Price</dt><dd>$10 for 20 <small>$1 each</small></dd></div><div><dt>Carry at most</dt><dd>99</dd></div><div><dt>Arms level</dt><dd>Every game <small>Sold at every arms level</small></dd></div></dl>
+</article>
+<article id="smoke-tracer">
+<h3>Smoke Tracer</h3>
+<p class="summary">A tracer that leaves a trail behind it.</p>
+<p>Its path is drawn on the field as a line in your colour, as that of a Tracer.</p>
+<p>Useless with Trace Paths on, where every shot leaves a trail; the shop then hides it.</p>
+<dl class="facts"><div><dt>Damage</dt><dd>None</dd></div><div><dt>Reload in Live</dt><dd>1 s</dd></div><div><dt>Guidance</dt><dd>Can be steered</dd></div><div><dt>Price</dt><dd>$500 for 10 <small>$50 each</small></dd></div><div><dt>Carry at most</dt><dd>99</dd></div><div><dt>Arms level</dt><dd>1 or higher <small>Not sold in a game with a lower arms level</small></dd></div></dl>
+</article>
+</section>
+<section id="guidance">
+<h2>Guidance systems</h2>
+<p class="about">Chosen beside the weapon for the next shot, and used up only when they can steer it.</p>
+<article id="heat-guidance">
+<h3>Heat Guidance</h3>
+<p class="summary">Steers the shot straight to a tank it passes close to.</p>
+<p>When the shot comes near the tank of another player, it turns and flies straight at it.</p>
+<p>It needs no target: it finds its own. The shot still has to come close, so aim well.</p>
+<p>The only guidance system that does not ask for a target.</p>
+<dl class="facts"><div><dt>Target</dt><dd>Finds its own</dd></div><div><dt>Cannot steer</dt><dd>MIRV, Death's Head, Riot Charge, Riot Blast, Dirt Charge, Plasma Blast, Laser</dd></div><div><dt>Price</dt><dd>$10,000 for 6 <small>$1,667 each</small></dd></div><div><dt>Carry at most</dt><dd>99</dd></div><div><dt>Arms level</dt><dd>2 or higher <small>Not sold in a game with a lower arms level</small></dd></div></dl>
+</article>
+<article id="ballistic-guidance">
+<h3>Ballistic Guidance</h3>
+<p class="summary">Sets the power for you to hit the target at the angle you chose.</p>
+<p>Choose the target and the angle; the power is chosen so that the shot lands on the target, with the wind.</p>
+<p>If no power can reach it at that angle, the shot goes as you aimed it.</p>
+<p>It only sets the power: the shot still flies a normal arc, and a hill in the way stops it.</p>
+<dl class="facts"><div><dt>Target</dt><dd>A tank or a point you choose</dd></div><div><dt>Cannot steer</dt><dd>MIRV, Death's Head, Riot Charge, Riot Blast, Dirt Charge, Plasma Blast, Laser</dd></div><div><dt>Price</dt><dd>$10,000 for 2 <small>$5,000 each</small></dd></div><div><dt>Carry at most</dt><dd>99</dd></div><div><dt>Arms level</dt><dd>2 or higher <small>Not sold in a game with a lower arms level</small></dd></div></dl>
+</article>
+<article id="horz-guidance">
+<h3>Horz Guidance</h3>
+<p class="summary">Turns the shot sideways to the target once it is level with it.</p>
+<p>Aim to come down past the target: at the height of the target the shot turns and flies straight at it.</p>
+<p>Good for a tank on a cliff or under an overhang.</p>
+<p>Vert Guidance turns down instead, when the shot is above the target.</p>
+<dl class="facts"><div><dt>Target</dt><dd>A tank or a point you choose</dd></div><div><dt>Cannot steer</dt><dd>MIRV, Death's Head, Riot Charge, Riot Blast, Dirt Charge, Plasma Blast, Laser</dd></div><div><dt>Price</dt><dd>$15,000 for 5 <small>$3,000 each</small></dd></div><div><dt>Carry at most</dt><dd>99</dd></div><div><dt>Arms level</dt><dd>1 or higher <small>Not sold in a game with a lower arms level</small></dd></div></dl>
+</article>
+<article id="vert-guidance">
+<h3>Vert Guidance</h3>
+<p class="summary">Drops the shot straight down when it is over the target.</p>
+<p>Aim to fly over the target: right above it the shot turns and falls straight down on it.</p>
+<p>Good against a tank in a deep hole.</p>
+<p>Horz Guidance turns sideways instead, at the height of the target.</p>
+<dl class="facts"><div><dt>Target</dt><dd>A tank or a point you choose</dd></div><div><dt>Cannot steer</dt><dd>MIRV, Death's Head, Riot Charge, Riot Blast, Dirt Charge, Plasma Blast, Laser</dd></div><div><dt>Price</dt><dd>$20,000 for 5 <small>$4,000 each</small></dd></div><div><dt>Carry at most</dt><dd>99</dd></div><div><dt>Arms level</dt><dd>1 or higher <small>Not sold in a game with a lower arms level</small></dd></div></dl>
+</article>
+<article id="lazy-boy">
+<h3>Lazy Boy</h3>
+<p class="summary">Flies straight to the target, over anything in the way.</p>
+<p>The shot goes in a straight line to the target from the start, climbing over hills in the way.</p>
+<p>The surest way to hit, at a high price.</p>
+<p>Needs no aim at all, unlike the other guidance systems.</p>
+<dl class="facts"><div><dt>Target</dt><dd>A tank or a point you choose</dd></div><div><dt>Cannot steer</dt><dd>MIRV, Death's Head, Riot Charge, Riot Blast, Dirt Charge, Plasma Blast, Laser</dd></div><div><dt>Price</dt><dd>$20,000 for 2 <small>$10,000 each</small></dd></div><div><dt>Carry at most</dt><dd>99</dd></div><div><dt>Arms level</dt><dd>3 or higher <small>Not sold in a game with a lower arms level</small></dd></div></dl>
+</article>
+</section>
+<section id="shields">
+<h2>Shields</h2>
+<p class="about">Put up to take the damage of the explosions of others, until they are used up.</p>
+<article id="mag-deflector">
+<h3>Mag Deflector</h3>
+<p class="summary">A weak shield that pushes falling projectiles up and aside.</p>
+<p>Put it up from the inventory. Projectiles of others that come down over the tank are pushed away, as by a magnet, and each one pushed wears it down.</p>
+<p>A fast shot still gets through. It also takes some of the damage of explosions.</p>
+<p>Cheap and weak. The Super Mag pushes much harder.</p>
+<dl class="facts"><div><dt>Strength</dt><dd>50 <small>The damage it takes before it is gone</small></dd></div><div><dt>Pushes away</dt><dd>1.6 × gravity <small>Each push costs 10</small></dd></div><div><dt>Laser</dt><dd>Goes through</dd></div><div><dt>Price</dt><dd>$10,000 for 2 <small>$5,000 each</small></dd></div><div><dt>Carry at most</dt><dd>99</dd></div><div><dt>Arms level</dt><dd>2 or higher <small>Not sold in a game with a lower arms level</small></dd></div></dl>
+</article>
+<article id="shield">
+<h3>Shield</h3>
+<p class="summary">Takes the damage of explosions until it is used up.</p>
+<p>Put it up from the inventory. A ring is drawn around the tank, and the explosions of others take from the shield instead of the tank.</p>
+<p>A projectile that hits the ring directly does not explode, and costs the shield a little. It never protects from your own shots.</p>
+<p>The Force Shield and the Heavy Shield last longer.</p>
+<dl class="facts"><div><dt>Strength</dt><dd>100 <small>The damage it takes before it is gone</small></dd></div><div><dt>Direct hit</dt><dd>−10 % <small>Of its full strength; the projectile does not explode</small></dd></div><div><dt>Laser</dt><dd>Goes through</dd></div><div><dt>Price</dt><dd>$20,000 for 3 <small>$6,667 each</small></dd></div><div><dt>Carry at most</dt><dd>99</dd></div><div><dt>Arms level</dt><dd>3 or higher <small>Not sold in a game with a lower arms level</small></dd></div></dl>
+</article>
+<article id="force-shield">
+<h3>Force Shield</h3>
+<p class="summary">A shield that throws projectiles back.</p>
+<p>Projectiles of others that fly into it bounce off, at a cost to the shield. It also takes the damage of explosions.</p>
+<p>Stronger than a Shield, and the bouncing keeps many shots from going off next to the tank.</p>
+<dl class="facts"><div><dt>Strength</dt><dd>150 <small>The damage it takes before it is gone</small></dd></div><div><dt>Direct hit</dt><dd>−10 % <small>Of its full strength; the projectile does not explode</small></dd></div><div><dt>Throws back</dt><dd>Yes <small>Each bounce costs 30</small></dd></div><div><dt>Laser</dt><dd>Goes through</dd></div><div><dt>Price</dt><dd>$25,000 for 3 <small>$8,333 each</small></dd></div><div><dt>Carry at most</dt><dd>99</dd></div><div><dt>Arms level</dt><dd>3 or higher <small>Not sold in a game with a lower arms level</small></dd></div></dl>
+</article>
+<article id="heavy-shield">
+<h3>Heavy Shield</h3>
+<p class="summary">A strong shield with a thick ring.</p>
+<p>Takes a lot of damage before it is gone, and a direct hit wears it less than a Shield.</p>
+<p>Lasts longest of the plain shields, but does not push or throw back.</p>
+<dl class="facts"><div><dt>Strength</dt><dd>200 <small>The damage it takes before it is gone</small></dd></div><div><dt>Direct hit</dt><dd>−7 % <small>Of its full strength; the projectile does not explode</small></dd></div><div><dt>Laser</dt><dd>Goes through</dd></div><div><dt>Price</dt><dd>$30,000 for 2 <small>$15,000 each</small></dd></div><div><dt>Carry at most</dt><dd>99</dd></div><div><dt>Arms level</dt><dd>4 or higher <small>Not sold in a game with a lower arms level</small></dd></div></dl>
+</article>
+<article id="super-mag">
+<h3>Super Mag</h3>
+<p class="summary">The strongest shield: it pushes projectiles away and stops the Laser.</p>
+<p>As strong as a Heavy Shield, and it pushes the projectiles of others that come over the tank away, hard.</p>
+<p>The only shield that a Laser does not go through.</p>
+<p>The best defence there is, at the highest price.</p>
+<dl class="facts"><div><dt>Strength</dt><dd>200 <small>The damage it takes before it is gone</small></dd></div><div><dt>Pushes away</dt><dd>2.6 × gravity <small>Each push costs 10</small></dd></div><div><dt>Laser</dt><dd>Stops it</dd></div><div><dt>Price</dt><dd>$40,000 for 2 <small>$20,000 each</small></dd></div><div><dt>Carry at most</dt><dd>99</dd></div><div><dt>Arms level</dt><dd>4 or higher <small>Not sold in a game with a lower arms level</small></dd></div></dl>
+</article>
+<article id="auto-defense">
+<h3>Auto Defense</h3>
+<p class="summary">Lets you put up your defences at the start of every round.</p>
+<p>Bought once, it lasts the rest of the game. At the start of each round, before the first shot, its owners get a turn of their own to put up a shield, use batteries and set their parachutes.</p>
+<p>In the classic mode a shield is otherwise put up only on your own turn, when it may be too late.</p>
+<p>Useful only with a shield to put up. Its price depends on how many rounds are left.</p>
+<dl class="facts"><div><dt>Price</dt><dd>$1,500 a round <small>For each round left in the game, the later rounds counted less with interest: with 10 rounds left and 5 % interest, $12,161. With no interest, $1,500 whatever is left.</small></dd></div><div><dt>Lasts</dt><dd>The rest of the game</dd></div><div><dt>Arms level</dt><dd>3 or higher <small>Not sold in a game with a lower arms level</small></dd></div></dl>
+</article>
+</section>
+<section id="gear">
+<h2>Tank gear</h2>
+<p class="about">Accessories that keep the tank alive, move it or change how its shots land.</p>
+<article id="parachute">
+<h3>Parachute</h3>
+<p class="summary">Opens by itself when the tank falls far enough to be hurt.</p>
+<p>When the ground goes from under the tank, a parachute opens and the fall does no damage. One is used for a fall.</p>
+<p>In the inventory you can turn them off and set how big a fall is worth one.</p>
+<p>Protects against falls only, not explosions.</p>
+<dl class="facts"><div><dt>Opens</dt><dd>For a fall that takes more than 5 <small>The safety threshold, which each player can change</small></dd></div><div><dt>Price</dt><dd>$10,000 for 8 <small>$1,250 each</small></dd></div><div><dt>Carry at most</dt><dd>99</dd></div><div><dt>Arms level</dt><dd>2 or higher <small>Not sold in a game with a lower arms level</small></dd></div></dl>
+</article>
+<article id="battery">
+<h3>Battery</h3>
+<p class="summary">Gives the tank energy back, or powers the energy weapons.</p>
+<p>Use one from the inventory to get some energy back. A tank with more energy can also fire with more power.</p>
+<p>The Plasma Blast and the Laser use batteries when they are fired, which makes them stronger.</p>
+<p>The only way to repair a tank during a round.</p>
+<dl class="facts"><div><dt>Energy</dt><dd>+10 <small>Up to 100</small></dd></div><div><dt>Energy weapons</dt><dd>Up to 5 a shot</dd></div><div><dt>Price</dt><dd>$5,000 for 10 <small>$500 each</small></dd></div><div><dt>Carry at most</dt><dd>99</dd></div><div><dt>Arms level</dt><dd>2 or higher <small>Not sold in a game with a lower arms level</small></dd></div></dl>
+</article>
+<article id="fuel">
+<h3>Fuel Tank</h3>
+<p class="summary">Fuel to move the tank along the ground.</p>
+<p>Move left or right with the move buttons: a step uses fuel, and climbing uses more.</p>
+<p>A tank cannot climb a steep step, and one that goes down a steep step slides and falls.</p>
+<p>Move out of a valley, away from a tank that has your range, or closer for a Plasma Blast.</p>
+<p>The Bunker is a fixed emplacement: it cannot buy or use fuel.</p>
+<dl class="facts"><div><dt>A step</dt><dd>1 unit <small>And 1 more for each pixel climbed</small></dd></div><div><dt>Price</dt><dd>$10,000 for 100 units <small>$100 each</small></dd></div><div><dt>Carry at most</dt><dd>990 units</dd></div><div><dt>Arms level</dt><dd>3 or higher <small>Not sold in a game with a lower arms level</small></dd></div></dl>
+</article>
+<article id="contact-trigger">
+<h3>Contact Trigger</h3>
+<p class="summary">Makes the next shot explode on the surface instead of burrowing.</p>
+<p>Normally a missile goes a little into the dirt before it explodes. Armed with a Contact Trigger, it explodes as it touches.</p>
+<p>One covers all the warheads of a shot, and is used up only by a shot that would have burrowed.</p>
+<p>Useless with Tunneling off, where everything explodes on contact; the shop then hides it.</p>
+<dl class="facts"><div><dt>Works on</dt><dd>Baby Missile, Missile, Baby Nuke, Nuke, MIRV, Death's Head, Leap Frog, Funky Bomb, Riot Bomb, Heavy Riot Bomb <small>The weapons that burrow</small></dd></div><div><dt>Price</dt><dd>$1,000 for 25 <small>$40 each</small></dd></div><div><dt>Carry at most</dt><dd>99</dd></div><div><dt>Arms level</dt><dd>3 or higher <small>Not sold in a game with a lower arms level</small></dd></div></dl>
+</article>
+</section>
+    </main>
+    <footer class="site-foot">
+      <p>
+        Scorch is a free artillery game for the browser, after Scorched Earth. It needs no installing and no account.
+      </p>
+      <p><a href="../">Play the game</a> · <a href="../privacy/">Privacy</a></p>
+    </footer>
+  </body>
+</html>
