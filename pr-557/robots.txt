@@ -1,5 +1,5 @@
-# Everything of the site may be read. The views of the game are in the hash of the address, so the pages of
-# text beside it are what there is to read: the sitemap lists them.
+# Everything of the site may be read: the pages of text, and the game at /play/, whose views are in the hash of the
+# address. The sitemap lists what there is.
 User-agent: *
 Allow: /
 
